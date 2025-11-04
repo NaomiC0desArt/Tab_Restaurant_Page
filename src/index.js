@@ -1,5 +1,6 @@
 import "./style.css";
 import loadHome from "./home";
+import loadMenu from "./menu";
 
 console.log("We are serving");
 
@@ -32,6 +33,7 @@ tabs.addEventListener("click", (event) => {
       break;
     case "menu":
       cleanContent();
+      loadMenu(content);
       break;
     case "contact":
       cleanContent();
