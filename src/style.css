@@ -85,7 +85,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #eee;
+  background: #463f3a;
   border-radius: 10px;
   position: relative;
   max-width: 600px;
@@ -99,10 +99,11 @@ body {
   padding: 10px;
   cursor: pointer;
   z-index: 3;
+  color: #faf0ca;
 }
 
 .tabs .active {
-  background: white;
+  background: #a93a3a;
   height: calc(100% - 10px);
   width: calc(33% - 10px);
   position: absolute;
@@ -110,7 +111,7 @@ body {
   left: 0;
   transform: translateX(5px);
   border-radius: inherit;
-  box-shadow: 0 2px 2px #ccc;
+  box-shadow: 0 2px 2px #392828;
   transition: all 100ms;
 }
 
@@ -239,6 +240,7 @@ img {
   gap: 20px;
   grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
   grid-auto-rows: 1fr;
+  margin-bottom: 30px;
 }
 
 .contactContainer p,
@@ -286,4 +288,48 @@ img {
 
 .homepage-img h1 {
   color: #faf0ca;
+}
+
+/*Contact page*/
+
+.contactContainer h1,
+.contactContainer p {
+  text-align: center;
+}
+
+.contactContainer h1 {
+  margin: 12px;
+  font-size: 48px;
+  color: #ede5d9;
+}
+
+.contactContainer h1 + p {
+  margin-bottom: 30px;
+  color: #ede5d9;
+}
+
+.contactContainer h1 + p:last-child{
+  color: #ba4353;
+}
+
+.highlight{
+  color: #ede5d9;
+  font-weight: 600;
+  font-size: 22px;
+  background-color: #ba4353;
+  padding: 5px 8px;
+  border-radius: 15px;
+}
+
+.contact-card{
+  justify-content: center;
+}
+
+.contact-card p {
+  margin-top: 8px;
+  font-size: 15px;
+}
+
+.material-icons{
+  color: #a93a3a;
 }

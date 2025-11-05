@@ -22,11 +22,11 @@ export default function loadContactPage(parentContainer) {
   title.textContent = "Contact us";
 
   const text = document.createElement("p");
-  text.textContent = `At Bravo I'llorno, connecting with our community is just as important as the quality of our cuisine. If you have any questions, would like to make a reservation, or simply want to share your experience, we would love to hear from you!\n
+  text.innerHTML = `At Bravo I'llorno, connecting with our community is just as important as the quality of our cuisine. If you have any questions, would like to make a reservation, or simply want to share your experience, we would love to hear from you!
 
-We are available by phone, email, or in person at our restaurant.\n
+We are available by phone, email, or in person at our restaurant.
 
-We hope to see you soon at our table!`;
+<span class="highlight">We hope to see you soon at our table!</span>`;
 
   const contactCards = document.createElement("div");
   contactCards.classList.add("contact-cards-div");
