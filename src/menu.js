@@ -83,7 +83,6 @@ function createItemCard(item) {
 }
 
 /*data */
-
 addMenuItems(
   "STELLA BRAVA",
   "Star-shaped pizza with tomato sauce, mozzarella, ricotta, pepperoni, and basil",
@@ -127,7 +126,6 @@ addMenuItems(
   "food"
 );
 
-/*drinks */
 addMenuItems(
   "CALA ROSSA",
   "Frozen or fresh lemon and strawberry.",
@@ -135,7 +133,6 @@ addMenuItems(
   "https://fornobravo.myshopify.com/cdn/shop/files/frozenlimonyfresa_503x.jpg?v=1713984375",
   "beverage"
 );
-
 addMenuItems(
   "SAN VITO",
   "Frozen or fresh strawberry and passion fruit",
@@ -143,7 +140,6 @@ addMenuItems(
   "https://fornobravo.myshopify.com/cdn/shop/files/FrozendeChinolayGranadina_503x.jpg?v=1713984213",
   "beverage"
 );
-
 addMenuItems(
   "CAPRI",
   "Frozen or fresh lemon and mint juice.",
@@ -151,7 +147,6 @@ addMenuItems(
   "https://fornobravo.myshopify.com/cdn/shop/files/FrozendeLimonyMenta_503x.jpg?v=1713984170",
   "beverage"
 );
-
 addMenuItems(
   "PERONI",
   "LAGER beer (ITALY)",
@@ -159,7 +154,6 @@ addMenuItems(
   "https://www.malabarbistro.es/wp-content/uploads/2022/09/product-13.jpeg",
   "beverage"
 );
-
 addMenuItems(
   "VILLA S. ANDREA II PERTICATO",
   "Italian red wine",

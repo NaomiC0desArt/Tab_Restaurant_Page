@@ -1,3 +1,86 @@
+/*
+  Josh's Custom CSS Reset
+  https://www.joshwcomeau.com/css/custom-css-reset/
+*/
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+p {
+  text-wrap: pretty;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  text-wrap: balance;
+}
+
+table {
+  border-color: currentcolor;
+}
+
+#root,
+#__next {
+  isolation: isolate;
+}
+
+html {
+  height: 100%;
+  font-family: "Roboto", Arial, Helvetica, sans-serif;
+  background-color: #70712e;
+  color: #463f3a;
+}
+
+body {
+  height: 100vh;
+  padding-top: 20px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
 .tabs {
   display: flex;
   align-items: center;
@@ -6,7 +89,7 @@
   border-radius: 10px;
   position: relative;
   max-width: 600px;
-  margin: 20px auto;
+  margin: 0px auto 20px auto;
 }
 
 .tabs button {
@@ -15,7 +98,7 @@
   border: none;
   padding: 10px;
   cursor: pointer;
-  z-index: 2;
+  z-index: 3;
 }
 
 .tabs .active {
@@ -37,6 +120,7 @@
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
 }
 
 .presentation {
@@ -44,14 +128,29 @@
   justify-content: center;
   flex-direction: column;
   align-items: center;
-  width: clamp(180px, 50vw, 600px);
+  width: clamp(180px, 50vw, 700px);
+}
+
+.presentation h1 {
+  margin-top: 120px;
+  margin-bottom: 20px;
+  font-family: "Noto Serif TC", serif;
+  font-weight: 600;
+  font-size: 68px;
+}
+
+.presentation p {
+  text-align: center;
+  white-space: pre-line;
+  font-size: 15px;
 }
 
 /*card*/
 
 .food-card,
-.beverage-card {
-  background-color: white;
+.beverage-card,
+.contact-card {
+  background-color: #ede5d9;
   border-radius: 10px;
   padding: 28px;
   box-shadow: 0px 4px 8px -1px rgba(0, 0, 0, 0.1);
@@ -59,14 +158,23 @@
   flex-direction: column;
   align-items: center;
 }
-.card-container {
+.card-container,
+.contactContainer {
   width: clamp(180px, 50vw, 800px);
+}
+
+.card-container h2 {
+  font-family: "Noto Serif TC", serif;
+  text-align: center;
+  margin: 15px 0px;
+  font-size: 45px;
+  color: #f3ebe0;
 }
 
 #menu-food-section {
   display: grid;
   gap: 20px;
-  grid-template-columns: repeat(auto-fill, minmax(250px, 4fr));
+  grid-template-columns: repeat(auto-fill, minmax(250px, 3fr));
   grid-auto-rows: 1fr;
 }
 
@@ -75,6 +183,7 @@ img {
   height: 200px;
   object-fit: cover;
   border-radius: 20px;
+  box-shadow: 0px 4px 8px -1px rgba(0, 0, 0, 0.1);
 }
 
 .food-card p:last-child,
@@ -82,10 +191,42 @@ img {
   margin-top: auto;
 }
 
-.description {
+.description,
+.food-card h4,
+.beverage-card h4 {
   text-align: center;
 }
 
+.description {
+  font-size: 14px;
+  margin: 5px 0px;
+}
+
+.food-card h4 {
+  margin-top: 10px;
+  color: #a93a3a;
+}
+
+.beverage-card h4 {
+  margin-top: 10px;
+  color: #ba4353;
+}
+
+.food-card p:last-child,
+.beverage-card p:last-child {
+  padding: 5px 8px;
+  border-radius: 10px;
+  color: #ede5d9;
+  box-shadow: 0px 4px 8px -1px rgba(0, 0, 0, 0.1);
+}
+
+.food-card p:last-child {
+  background-color: #a93a3a;
+}
+
+.beverage-card p:last-child {
+  background-color: #ba4353;
+}
 .beverage-card img {
   width: 160px;
   height: 180px;
@@ -96,6 +237,53 @@ img {
 #menu-drink-section {
   display: grid;
   gap: 20px;
-  grid-template-columns: repeat(auto-fill, minmax(175px, 5fr));
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
   grid-auto-rows: 1fr;
+}
+
+.contactContainer p,
+.contact-card p {
+  white-space: pre-line;
+}
+
+.contact-cards-div {
+  display: grid;
+  gap: 20px;
+  grid-auto-rows: 1fr;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.homepage-img {
+  height: 100vh;
+  background-image: url("https://www.travelandleisure.com/thmb/8z95bf6yaGn0hTm3jzLhslOQYYg=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/TAL-lake-como-italy-recirc-ITALYTAX24-12545c3a6e544240a674f603c9a0d21a.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.homepage-img::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #305c7d;
+  opacity: 0.6;
+  z-index: 1;
+}
+
+.homepage-img h1,
+.homepage-img p,
+.homepage-img header {
+  position: relative;
+  z-index: 2;
+}
+
+.homepage-img p {
+  color: #f5f3ef;
+}
+
+.homepage-img h1 {
+  color: #faf0ca;
 }

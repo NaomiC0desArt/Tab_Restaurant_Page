@@ -14,7 +14,7 @@ export default function loadHome(parentContainer) {
             culinary offering dedicated to providing the best Italian food. We
             use genuinely Italian products and the freshest ingredients to
             guarantee an unmatched taste, all within a warm and familiar
-            framework.`;
+            framework.\n\n`;
 
   const paragraph2 = document.createElement("p");
   paragraph2.textContent = `We strive to offer a moment of happiness at every gathering,

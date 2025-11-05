@@ -1,6 +1,7 @@
 import "./style.css";
 import loadHome from "./home";
 import loadMenu from "./menu";
+import loadContactPage from "./contact";
 
 console.log("We are serving");
 
@@ -21,6 +22,11 @@ function cleanContent() {
   content.innerHTML = "";
 }
 
+const html = document.body;
+
+function clearBackgroundClasses(element){
+  element.classList.remove("homepage-img");
+}
 const tabs = document.querySelector(".tabs");
 
 tabs.addEventListener("click", (event) => {
@@ -29,14 +35,19 @@ tabs.addEventListener("click", (event) => {
   switch (target.id) {
     case "home":
       cleanContent();
+      clearBackgroundClasses(html);
+      html.classList.add('homepage-img');
       loadHome(content);
       break;
     case "menu":
       cleanContent();
+      clearBackgroundClasses(html);
       loadMenu(content);
       break;
     case "contact":
       cleanContent();
+      clearBackgroundClasses(html);
+      loadContactPage(content);
       break;
   }
 });
